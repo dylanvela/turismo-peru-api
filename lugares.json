@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "titulo": "Machu Picchu",
+    "subtitulo": "Ciudadela inca del siglo XV",
+    "descripcion": "Machu Picchu es una ciudadela inca construida en el siglo XV sobre una cresta montañosa a 2,430 metros sobre el nivel del mar, en la provincia de Urubamba, Cusco. Es considerada Patrimonio de la Humanidad por la UNESCO y una de las Siete Maravillas del Mundo Moderno. Su arquitectura de piedra demuestra el avanzado conocimiento de ingeniería y astronomía de los incas.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu%2C_Peru.jpg?width=800",
+    "latitud": -13.163141,
+    "longitud": -72.544963
+  },
+  {
+    "id": 2,
+    "titulo": "Kuélap",
+    "subtitulo": "Fortaleza de la cultura Chachapoyas",
+    "descripcion": "Kuélap es un sitio arqueológico preinca ubicado en los Andes nororientales del Perú, en la provincia de Luya, departamento de Amazonas. Construido por la cultura Chachapoyas hacia el siglo XI, cuenta con murallas de piedra que alcanzan hasta 19 metros de altura y alberga más de 400 estructuras circulares.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuelap.jpg?width=800",
+    "latitud": -6.421944,
+    "longitud": -77.928889
+  },
+  {
+    "id": 3,
+    "titulo": "Sacsayhuamán",
+    "subtitulo": "Complejo arqueológico inca en Cusco",
+    "descripcion": "Sacsayhuamán es un conjunto arqueológico inca ubicado al norte de la ciudad del Cusco, conocido por sus enormes muros de piedra construidos con bloques que encajan perfectamente sin uso de argamasa. Se cree que cumplió funciones ceremoniales, religiosas y militares para el Imperio Inca.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacsayhuaman%20Inca.jpg?width=800",
+    "latitud": -13.508889,
+    "longitud": -71.981944
+  },
+  {
+    "id": 4,
+    "titulo": "Chan Chan",
+    "subtitulo": "Ciudad de barro más grande de América prehispánica",
+    "descripcion": "Chan Chan fue la capital del Reino Chimú y es la ciudad de adobe más grande de la América prehispánica, ubicada cerca de Trujillo, en la región La Libertad. Sus muros están decorados con relieves geométricos y representaciones de aves y peces, reflejando la cosmovisión de la cultura Chimú.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20detail%20at%20Chan%20Chan.JPG?width=800",
+    "latitud": -8.106944,
+    "longitud": -79.074444
+  },
+  {
+    "id": 5,
+    "titulo": "Huaca Pucllana",
+    "subtitulo": "Pirámide preincaica en plena ciudad de Lima",
+    "descripcion": "Huaca Pucllana es un centro ceremonial y administrativo construido por la cultura Lima entre los años 200 y 700 d.C. Está ubicada en el distrito de Miraflores, en Lima, y es una pirámide escalonada de adobe que funcionó como centro religioso antes de ser usada por la cultura Wari.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Huaca%20Pucllana%201.JPG?width=800",
+    "latitud": -12.110556,
+    "longitud": -77.030556
+  },
+  {
+    "id": 6,
+    "titulo": "Caral",
+    "subtitulo": "La civilización más antigua de América",
+    "descripcion": "Caral es considerada la civilización más antigua de América, con una antigüedad de más de 5,000 años. Está ubicada en el valle de Supe, región Lima, y cuenta con pirámides escalonadas, plazas circulares y un anfiteatro, evidenciando un complejo desarrollo urbano y social sin precedentes en el continente.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Pyramid%20and%20circular%20enclosure.%20Caral%2C%20Peru.jpg?width=800",
+    "latitud": -10.893611,
+    "longitud": -77.520833
+  },
+  {
+    "id": 7,
+    "titulo": "Choquequirao",
+    "subtitulo": "La hermana sagrada de Machu Picchu",
+    "descripcion": "Choquequirao es un complejo arqueológico inca ubicado en la provincia de La Convención, Cusco, a 3,033 metros sobre el nivel del mar. Comparte similitudes arquitectónicas con Machu Picchu y solo es accesible mediante una caminata de varios días, lo que la mantiene menos visitada y muy bien conservada.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Choquequirao.jpg?width=800",
+    "latitud": -13.272778,
+    "longitud": -72.683056
+  },
+  {
+    "id": 8,
+    "titulo": "Líneas de Nazca",
+    "subtitulo": "Geoglifos milenarios en el desierto",
+    "descripcion": "Las Líneas de Nazca son un conjunto de geoglifos trazados en el desierto de la región Ica, atribuidos a la cultura Nazca entre los años 500 a.C. y 500 d.C. Representan figuras de animales, plantas y formas geométricas que solo pueden apreciarse completamente desde el aire, y son Patrimonio de la Humanidad por la UNESCO.",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Nazca%20Lines%2C%20Monkey.JPG?width=800",
+    "latitud": -14.739444,
+    "longitud": -75.13
+  }
+]
